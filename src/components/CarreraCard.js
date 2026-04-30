@@ -9,7 +9,7 @@ function CarreraCard({ carrera }) {
           className="w-full h-40 object-cover"
         />
   
-      
+        {/* Contenido */}
         <div className="p-4 space-y-2">
           
           <h3 className="text-lg font-bold text-gray-800">
